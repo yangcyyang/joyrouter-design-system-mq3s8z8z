@@ -1,0 +1,40 @@
+{
+  "candidateId": "347a618f-a632-442b-a0df-6df53ad8917d",
+  "projectId": "ds-design-system",
+  "runId": "d94ae34b-c9dd-4c46-87af-d44aed769c9f",
+  "conversationId": "79a28f1d-582f-4966-91f1-207aa9c44ce4",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1780835955794
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 7747,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 5130,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 2341,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 8399,
+      "copied": true
+    }
+  ]
+}

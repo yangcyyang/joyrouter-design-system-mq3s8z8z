@@ -1,0 +1,29 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "joyrouter-design-system-mq3s8z8z",
+  "title": "Joyrouter 黑色主题 Design System",
+  "version": "0.1.0",
+  "description": "这是一个 Open Design 设计系统工作区，用于复用 `悦如 · Token Hub / Joyrouter` 的黑色企业级 AI 网关视觉体系。系统来源是项目中的产品方案 PDF，而不是外部仓库或通用模板。",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  },
+  "plugin": {
+    "repo": "https://github.com/yangcyyang/joyrouter-design-system-mq3s8z8z"
+  },
+  "homepage": "https://github.com/yangcyyang/joyrouter-design-system-mq3s8z8z",
+  "author": {
+    "url": "https://github.com/yangcyyang"
+  }
+}
